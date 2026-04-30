@@ -12,6 +12,7 @@ Scores are 1-5 written by the critic sub-agent. `—` means baseline or no score
 | baseline-v001 | baseline | — | — | — | — | — | — | — | `docs/autoresearch/tracks/claude-code/baseline-v001` |
 | baseline-v002 | baseline | — | — | — | — | — | — | — | `docs/autoresearch/tracks/claude-code/baseline-v002` |
 | baseline-v003 | baseline | — | — | — | — | — | — | — | `docs/autoresearch/tracks/claude-code/baseline-v003` |
+| baseline-v004 | baseline | — | — | — | — | — | — | — | `docs/autoresearch/tracks/claude-code/baseline-v004` |
 
 ## Legend
 
