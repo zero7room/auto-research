@@ -1,0 +1,21 @@
+{
+  "track": "codex",
+  "activeVersion": "baseline-v003",
+  "baseVersion": "v001",
+  "latestRetainedVersion": "baseline-v003",
+  "updatedAt": "2026-04-29T14:38:51+00:00",
+  "versionCount": 4,
+  "batchSize": 33,
+  "completedIterations": 0,
+  "closedIterations": 73,
+  "completedPhases": 3,
+  "currentBatch": 4,
+  "iterationsInCurrentBatch": 0,
+  "guidancePhase": "phase-004",
+  "guidancePath": null,
+  "guidancePresent": false,
+  "phaseSummaryDue": null,
+  "compressionDue": null,
+  "consecutiveRejected": 0,
+  "consecutiveFlatRetained": 0
+}

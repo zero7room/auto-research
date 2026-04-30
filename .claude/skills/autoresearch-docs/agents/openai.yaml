@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autoresearch Docs"
+  short_description: "Continuously iterates project requirements and design docs"
+  default_prompt: "Continuously improve this project's requirements and design documentation using the autoresearch-docs loop."
